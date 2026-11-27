@@ -1,0 +1,4 @@
+{
+  "ENDLESS_RUN_MODIFIER.title": "エンドレス",
+  "ENDLESS_RUN_MODIFIER.description": "エンドレス第{Loop}周。モンスターの攻撃ダメージ[red]+{Spear}%[/red]、最大HP・ブロック・回復[red]+{Shield}%[/red]。"
+}

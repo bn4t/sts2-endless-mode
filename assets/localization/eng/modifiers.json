@@ -1,0 +1,4 @@
+{
+  "ENDLESS_RUN_MODIFIER.title": "Endless",
+  "ENDLESS_RUN_MODIFIER.description": "Endless loop {Loop}. Monsters deal [red]+{Spear}%[/red] attack damage and have [red]+{Shield}%[/red] max HP, block and healing."
+}

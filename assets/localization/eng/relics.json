@@ -1,0 +1,20 @@
+{
+  "PLAGUE_SPEAR.title": "Plague Spear",
+  "PLAGUE_SPEAR.description": "Monsters deal [blue]{Percent}%[/blue] more attack damage for each stack (currently [red]+{Total}%[/red]).",
+  "PLAGUE_SPEAR.flavor": "Its tip remembers every loop.",
+  "PLAGUE_SHIELD.title": "Plague Shield",
+  "PLAGUE_SHIELD.description": "Monsters gain [blue]{Percent}%[/blue] more max HP, block and healing for each stack (currently [red]+{Total}%[/red]).",
+  "PLAGUE_SHIELD.flavor": "Heavy enough to block time itself.",
+  "MIMIC_INFESTATION.title": "Mimic Infestation",
+  "MIMIC_INFESTATION.description": "Treasure rooms become elite fights. Elite fights no longer drop relics.",
+  "MIMIC_INFESTATION.flavor": "Every lid now hides teeth.",
+  "TIME_MAZE.title": "Time Maze",
+  "TIME_MAZE.description": "You cannot play more than [blue]{Cards}[/blue] cards each turn.",
+  "TIME_MAZE.flavor": "The path still moves forward. Your steps do not.",
+  "MUZZLE.title": "Muzzle",
+  "MUZZLE.description": "You can no longer increase max HP. Healing you receive is [red]halved[/red].",
+  "MUZZLE.flavor": "It tightens when breathing matters most.",
+  "HORRIBLE_TROPHY.title": "Horrible Trophy",
+  "HORRIBLE_TROPHY.description": "Each stack adds [blue]1[/blue] [red]Enthralled[/red] to your deck.",
+  "HORRIBLE_TROPHY.flavor": "Stare too long and it will hang you with the rest."
+}

@@ -1,0 +1,1 @@
+{"id":"EndlessLab","name":"Endless Lab (test driver)","author":"sts-endless","description":"Test-only AutoSlay driver for Endless Mode. Does nothing unless ENDLESS_LAB=1.","version":"0.0.1","has_pck":false,"has_dll":true,"affects_gameplay":false,"dependencies":[{"id":"EndlessMode","min_version":"1.0.0"}]}
